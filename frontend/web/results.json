@@ -1,5 +1,1905 @@
 [
   {
+    "id": 5,
+    "lottery_name": "BHAGYATHARA",
+    "draw_code": "BT-83",
+    "draw_date": "2026-12-07",
+    "source_url": "https://result.keralalotteries.com/",
+    "pdf_path": "https://result.keralalotteries.com/viewlotisresult.php?drawserial=75462",
+    "winners": [
+      {
+        "prize_tier": "1st",
+        "prize_amount": 10000000,
+        "winning_number": "BL350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BA350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BB350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BC350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BD350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BE350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BF350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BG350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BH350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BJ350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BK350970"
+      },
+      {
+        "prize_tier": "Consolation",
+        "prize_amount": 5000,
+        "winning_number": "BM350970"
+      },
+      {
+        "prize_tier": "2nd",
+        "prize_amount": 3000000,
+        "winning_number": "BE673973"
+      },
+      {
+        "prize_tier": "3rd",
+        "prize_amount": 500000,
+        "winning_number": "BC324712"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "0052"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "0867"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "1047"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "1415"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "3426"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "3951"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "4427"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "4429"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "4556"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "5105"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "5181"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "5603"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "5947"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "6302"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "7861"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "8534"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "8723"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "9175"
+      },
+      {
+        "prize_tier": "4th",
+        "prize_amount": 5000,
+        "winning_number": "9831"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "0058"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "2460"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "4307"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "4864"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "6382"
+      },
+      {
+        "prize_tier": "5th",
+        "prize_amount": 2000,
+        "winning_number": "8405"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "0222"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "0402"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "0420"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1234"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1283"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1365"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1513"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1637"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1825"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "1894"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "3297"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "3953"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "4283"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "4614"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "4975"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "6007"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "6177"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "6964"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "7841"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "7851"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "8033"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "8427"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "8953"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "9099"
+      },
+      {
+        "prize_tier": "6th",
+        "prize_amount": 1000,
+        "winning_number": "9317"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0102"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0356"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0374"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0424"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0450"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0626"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0692"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "0977"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "1129"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "1267"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "1341"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "1817"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "1997"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2000"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2031"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2247"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2367"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2687"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2695"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2701"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2739"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2851"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2921"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "2952"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "3105"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "3113"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "3476"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "3718"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "3736"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4146"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4491"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4560"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4592"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4633"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4713"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "4807"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5163"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5299"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5325"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5444"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5525"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5562"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5579"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5589"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5700"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5714"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5791"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5869"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "5919"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6091"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6141"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6323"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6613"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6914"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6946"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6971"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "6985"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7158"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7257"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7296"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7301"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7321"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7438"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7737"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "7806"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8175"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8249"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8478"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8649"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8744"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8847"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8885"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "8981"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "9583"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "9763"
+      },
+      {
+        "prize_tier": "7th",
+        "prize_amount": 500,
+        "winning_number": "9799"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0005"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0071"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0232"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0233"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0259"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0265"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0328"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0467"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0523"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0763"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "0814"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1007"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1057"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1145"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1167"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1217"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1245"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1246"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1460"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "1708"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2121"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2624"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2682"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2767"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2885"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "2961"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3156"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3271"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3409"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3444"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3458"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3520"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3671"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3710"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3732"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3735"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3760"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "3894"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4208"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4300"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4406"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4466"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4569"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4608"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4629"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4747"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "4893"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5023"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5416"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5465"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5560"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5621"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "5846"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6273"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6519"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6565"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6620"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6676"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6685"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "6947"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7009"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7018"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7457"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7493"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7495"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7569"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7705"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7724"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7749"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7908"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "7912"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8022"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8039"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8111"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8164"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8240"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8468"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8597"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8601"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8628"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8722"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8861"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "8894"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9074"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9196"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9365"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9529"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9547"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9652"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9681"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9722"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9775"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9816"
+      },
+      {
+        "prize_tier": "8th",
+        "prize_amount": 200,
+        "winning_number": "9974"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0004"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0041"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0043"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0127"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0283"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0361"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0728"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0974"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "0981"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1053"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1062"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1159"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1170"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1203"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1270"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1282"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1284"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1321"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1343"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1349"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1447"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1568"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1651"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1685"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1746"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1768"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1911"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "1923"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2092"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2190"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2221"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2226"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2278"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2329"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2338"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2544"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2571"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2588"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2644"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2731"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2759"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2792"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2820"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "2899"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3042"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3043"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3179"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3193"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3197"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3329"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3427"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3516"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3576"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3689"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3767"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3816"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3821"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "3872"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4060"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4172"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4256"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4303"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4434"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4470"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4502"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4612"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4762"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4769"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4781"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4875"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "4876"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5075"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5080"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5100"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5120"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5281"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5326"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5395"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5409"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5414"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5469"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5723"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5775"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5927"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "5946"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6019"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6171"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6194"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6198"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6205"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6256"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6370"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6401"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6461"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6546"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6625"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6789"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6825"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6832"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6839"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "6871"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7010"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7027"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7095"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7118"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7130"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7131"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7139"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7144"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7195"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7401"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7448"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7465"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7710"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7734"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7800"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7884"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "7899"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8008"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8032"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8052"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8108"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8183"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8479"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8497"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8514"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8645"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8667"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8775"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "8962"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9134"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9197"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9218"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9286"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9484"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9500"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9510"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9550"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9634"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9687"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9692"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9705"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9809"
+      },
+      {
+        "prize_tier": "9th",
+        "prize_amount": 100,
+        "winning_number": "9856"
+      }
+    ]
+  },
+  {
     "id": 4,
     "lottery_name": "STHREE-SAKTHI",
     "draw_code": "SS-540",
